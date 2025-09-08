@@ -1,0 +1,9 @@
+bin/
+*.class
+*.log
+.settings/
+*.tmp
+*.bak
+*.swp
+*.DS_Store
+Thumbs.db
